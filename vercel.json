@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/Amazon Clone (Resources)/amazoncloneweb.html"
+    }
+  ]
+}
